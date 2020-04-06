@@ -1,2 +1,2 @@
 # Information 
-[GPS] (https://techlog.gurucat.net/239)
+[GPS_Info] (https://techlog.gurucat.net/239)
